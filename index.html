@@ -1,0 +1,93 @@
+ <!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لعبة صغيرة لك ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>جاوب على الأسئلة أولًا ❤️</h1>
+
+<!-- السؤال الأول -->
+<div id="q1">
+<p>لغز 1: مين بنوتك الحلوة؟</p>
+<input type="text" id="a1">
+<button onclick="check1()">التالي</button>
+</div>
+
+<!-- السؤال الثاني -->
+<div id="q2" style="display:none">
+<p>لغز 2: كم تحبني من 10؟</p>
+<input type="text" id="a2">
+<button onclick="check2()">التالي</button>
+</div>
+
+<!-- السؤال الثالث -->
+<div id="q3" style="display:none">
+<p>لغز 3: لو سمحلك الوقت نطلع يوم كامل مع بعض شو رح تعمل؟</p>
+<input type="text" id="a3">
+<button onclick="check3()">التالي</button>
+</div>
+
+<!-- زر المفاجأة -->
+<div id="secret" style="display:none">
+<button class="big-btn" onclick="showLove()">تعرف شغله يا زوجي؟</button>
+</div>
+
+<!-- الرسالة -->
+<div id="message" class="message">
+
+<p>
+ابراهيمي
+
+يمكن ما بعرف كل مرة كيف ارتب كلامي، بس في شي بقلبي لازم احكيه الك. وجودك بحياتي مو شي عادي بالنسبة الي، انت صرت جزء من يومي وتفكيري وراحتي. يمكن احيانا ما بعرف اعبر صح او يطلع كلامي بسيط، بس صدقني الشعور اللي جواتي الك اكبر بكتير من اي كلام ممكن ينكتب.
+
+انت الشخص اللي لما احكي معاه احس الدنيا خفت علي، ولما يمر يومي صعب مجرد وجودك فيه يخليني اهدى. معك حسيت باشياء ما حسيتها قبل، حسيت بالامان، بالاهتمام، وبشعور اني مو لحالي.
+
+يمكن انا مرات اخاف او افكر زيادة، بس الحقيقة انك صرت غالي علي بطريقة ما اقدر اوصفها. انت الشخص اللي لما يذكر اسمه يبتسم قلبي قبل وجهي، والشخص اللي صرت ادعي ربي يحفظه الي وما يحرمني منه.
+
+يمكن الحياة مو دايما سهلة، ويمكن تمر ايام صعبة، بس اللي اعرفه اني لما افكر فيك احس انه في شي حلو مستنيني لقدام. وجودك بحياتي علمني اشياء كتير… علمني انو في ناس فعلا يجي حضورهم يغير كل شي.
+
+ابراهيم، يمكن ما اقدر اوصف كل شي جواتي، بس يكفيني انك تعرف انك مهم عندي بصدق.
+
+الحمدلله على وجودك 🤍
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function check1(){
+document.getElementById("q1").style.display="none";
+document.getElementById("q2").style.display="block";
+}
+
+function check2(){
+document.getElementById("q2").style.display="none";
+document.getElementById("q3").style.display="block";
+}
+
+function check3(){
+document.getElementById("q3").style.display="none";
+document.getElementById("secret").style.display="block";
+}
+
+function showLove(){
+document.getElementById("secret").innerHTML =
+'<button class="big-btn" onclick="showMessage()">بنوتك تحبك ❤️</button>';
+}
+
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+</script>
+
+</body>
+</html>

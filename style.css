@@ -1,0 +1,77 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:'Segoe UI';
+background:linear-gradient(135deg,#ff4b6e,#ff758c);
+overflow:hidden;
+}
+
+/* الكرت */
+
+.container{
+background:white;
+padding:40px;
+border-radius:20px;
+width:420px;
+text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* العنوان */
+
+h1{
+color:#ff2b5a;
+margin-bottom:30px;
+}
+
+/* المدخلات */
+
+input{
+padding:10px;
+width:70%;
+border-radius:8px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+/* الأزرار */
+
+button{
+margin-top:15px;
+padding:10px 20px;
+background:#ff2b5a;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-size:14px;
+}
+
+button:hover{
+background:#e61e4d;
+}
+
+/* زر المفاجأة */
+
+.big-btn{
+font-size:18px;
+padding:15px 30px;
+border-radius:30px;
+background:#ff2b5a;
+}
+
+/* الرسالة */
+
+.message{
+display:none;
+margin-top:25px;
+text-align:right;
+line-height:1.9;
+color:#444;
+background:#fff0f3;
+padding:20px;
+border-radius:15px;
+} 
